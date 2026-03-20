@@ -1,0 +1,35 @@
+# SOP: Customer Support Excellence and Response Protocol
+
+## 1. Overview
+This Standard Operating Procedure (SOP) defines the mandatory standards for customer interaction, ticket resolution, and escalation within the Nutrabay ecosystem. Our goal is to provide empathetic, accurate, and rapid solutions to every athlete and fitness enthusiast.
+
+## 2. Professional Communication Standards
+### 2.1 Tone and Voice
+- Always maintain a professional, encouraging, and supportive tone.
+- Use the customer's name (if available) to personalize the interaction.
+- Avoid technical jargon that might confuse the customer.
+
+### 2.2 Response Time SLAs
+- Initial response within 2 working hours.
+- Resolution or concrete update within 24 hours.
+
+## 3. Core Procedures
+### 3.1 Order Inquiry Management
+1. Verify customer identity (Order ID, Email).
+2. Check real-time order status in the Logistics Dashboard.
+3. If delayed, identify the root cause (Warehouse, Courier, or Payment verification).
+4. Provide a clear timeline for delivery.
+
+### 3.2 Product Quality Escalation
+1. Request photo/video evidence of the product and its expiry/batch number.
+2. Cross-reference batch details with the Warehouse Management System.
+3. For verified quality issues, initiate an immediate replacement or refund.
+4. Notify the Quality Assurance (QA) team within 1 hour.
+
+## 4. Escalation Matrix
+- **Level 1**: General support (First point of contact).
+- **Level 2**: Senior Support (Unresolved issues > 24 hours).
+- **Level 3**: Operations Head (Critical payment or medical/health concerns).
+
+## 5. Continuous Improvement
+Feedback from customer interactions should be logged in the Weekly SOP Audit. If a recurring issue is identified, the protocol must be updated to prevent future occurrences.
